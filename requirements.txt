@@ -1,0 +1,6 @@
+# PenTool Core (AGPL-3.0) — başsız tarama çekirdeği bağımlılıkları.
+requests>=2.34.2,<3.0.0
+dnspython>=2.8.0,<3.0.0
+urllib3>=2.7.0,<3.0.0
+cryptography>=49.0.0,<50.0.0
+PyYAML>=6.0.3,<7.0.0

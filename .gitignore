@@ -1,0 +1,69 @@
+# === Kullanıcı verileri ve raporlar ===
+reports/
+*.db
+*.sqlite
+*.sqlite3
+
+# === Build çıktıları ===
+build/
+dist/
+*.exe
+*.zip
+
+# === Python bytecode ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Sanal ortamlar ===
+venv/
+.venv/
+env/
+.env/
+
+# === Ortam ve gizli dosyalar ===
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# === IDE ve editör ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# === Test ve kalite ===
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+.mypy_cache/
+.ruff_cache/
+
+# === OS dosyaları ===
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# === Build logları ===
+*.log
+warn-*.txt
+
+# === Üretilmiş rapor dosyaları ===
+*.pdf
+*.docx
+
+# === İndirilen nuclei şablonları (core/nuclei_downloader.py ile yeniden üretilir) ===
+nuclei_templates/
+
+# === Video / demo kayıtları (koda ait değil) ===
+*.mp4
+*.mov
+*.avi

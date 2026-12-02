@@ -1,0 +1,9 @@
+# Satır sonlarını normalize et — depoda LF, checkout'ta platforma göre.
+* text=auto eol=lf
+
+# İkili dosyalar
+*.png binary
+*.ico binary
+*.mp4 binary
+*.pdf binary
+*.docx binary

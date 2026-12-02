@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pentool-core"
+version = "1.3.1"
+description = "Headless security assessment engine: port/network/web/SSL/DNS scanning with scope + audit, MITRE-aware findings and JSON/HTML reports."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "AGPL-3.0-or-later"
+authors = [{name = "Torpil Studio"}]
+dependencies = [
+    "requests>=2.34.2,<3.0.0",
+    "dnspython>=2.8.0,<3.0.0",
+    "urllib3>=2.7.0,<3.0.0",
+    "cryptography>=49.0.0,<50.0.0",
+    "PyYAML>=6.0.3,<7.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "pytest-timeout>=2.2.0", "ruff>=0.5.0"]
+
+[project.scripts]
+pentool-cli = "cli:main"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "S", "B"]
+# Bandit (S*) kurallarından bir kısmı bu aracın *işlevinin* parçası olduğu için
+# bilinçli kapatıldı; kod hijyeni kuralları (E/F/W/B) zorunludur.
+ignore = [
+    "S101", "S603", "S607", "E501", "S501", "S310", "S324",
+    "S606", "S507", "S321", "S110", "S112",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: yavas testler",
+    "network: ag gerektiren testler",
+]
+filterwarnings = ["ignore::DeprecationWarning"]

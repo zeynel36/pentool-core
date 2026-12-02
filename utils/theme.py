@@ -1,0 +1,36 @@
+COLORS = {
+    "bg_primary":    "#0d1117",
+    "bg_secondary":  "#161b22",
+    "bg_card":       "#1c2128",
+    "bg_hover":      "#21262d",
+    "border":        "#30363d",
+    "accent":        "#00d4ff",
+    "accent_dim":    "#0096b7",
+    "accent_green":  "#00ff88",
+    "accent_red":    "#ff4444",
+    "accent_yellow": "#ffaa00",
+    "accent_purple": "#bd00ff",
+    "text_primary":  "#e6edf3",
+    "text_secondary":"#8b949e",
+    "text_dim":      "#484f58",
+    "success":       "#3fb950",
+    "warning":       "#d29922",
+    "error":         "#f85149",
+    "info":          "#58a6ff",
+    # Kategori renk kodları (sidebar)
+    "cat_genel":   "#00d4ff",
+    "cat_network": "#3fb950",
+    "cat_web":     "#58a6ff",
+    "cat_saldiri": "#ff4444",
+    "cat_araclar": "#bd00ff",
+}
+
+FONTS = {
+    "title":   ("Segoe UI", 20, "bold"),
+    "heading": ("Segoe UI", 14, "bold"),
+    "subhead": ("Segoe UI", 12, "bold"),
+    "body":    ("Segoe UI", 11),
+    "small":   ("Segoe UI", 10),
+    "mono":    ("Consolas", 11),
+    "mono_sm": ("Consolas", 10),
+}
